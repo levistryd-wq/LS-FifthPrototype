@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://c7bkbblvo5nik"]
+
+[ext_resource type="Script" uid="uid://bgu21oe1uaco7" path="res://ballspawner.gd" id="1_jchm1"]
+[ext_resource type="PackedScene" uid="uid://dlqoq2aknt0q1" path="res://ball.tscn" id="2_yefov"]
+
+[node name="spawner" type="Node2D" unique_id=239501367]
+script = ExtResource("1_jchm1")
+ball_scene = ExtResource("2_yefov")
+
+[node name="SpawnTimer" type="Timer" parent="." unique_id=1290320236]
+wait_time = 2.0
+autostart = true
+
+[node name="Marker2D" type="Marker2D" parent="." unique_id=2111164733]
+
+[connection signal="timeout" from="SpawnTimer" to="." method="_on_spawn_timer_timeout"]

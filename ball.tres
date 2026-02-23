@@ -1,0 +1,7 @@
+[gd_resource type="GradientTexture2D" format=3 uid="uid://f6saud08ycma"]
+
+[sub_resource type="Gradient" id="Gradient_q7ids"]
+
+[resource]
+gradient = SubResource("Gradient_q7ids")
+fill_to = Vector2(0.4957265, 0.35042736)

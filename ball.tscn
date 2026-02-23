@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://dlqoq2aknt0q1"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_cbx31"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_x8fbi"]
+radius = 32.0
+
+[sub_resource type="Gradient" id="Gradient_cbx31"]
+offsets = PackedFloat32Array(0.3433735, 0.5180723)
+colors = PackedColorArray(1, 1, 1, 1, 0.12156863, 0.12156863, 0.12156863, 0)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_x8fbi"]
+gradient = SubResource("Gradient_cbx31")
+fill = 1
+fill_from = Vector2(0.49130434, 0.4478261)
+
+[node name="ball" type="Node2D" unique_id=1552845921]
+
+[node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=1139898921]
+collision_layer = 3
+mass = 3.0
+physics_material_override = SubResource("PhysicsMaterial_cbx31")
+gravity_scale = 0.298
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D" unique_id=434834115]
+position = Vector2(-1, 6)
+shape = SubResource("CircleShape2D_x8fbi")
+
+[node name="Sprite2D" type="Sprite2D" parent="RigidBody2D" unique_id=1540818894]
+position = Vector2(1.0000019, 13)
+scale = Vector2(2.4648438, 2.265625)
+texture = SubResource("GradientTexture2D_x8fbi")
